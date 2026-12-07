@@ -1,8 +1,8 @@
 class Sandcastle < Formula
   desc "One OpenCode instance per Git repo, each in its own Apple container VM"
   homepage "https://github.com/cburkhal/sandcastle"
-  url "https://github.com/cburkhal/sandcastle/archive/refs/tags/v0.4.2.tar.gz"
-  sha256 "d1ca389799411c179da152161d7620c62f00b916d7f1473ec6aeb16e7b585d0b"
+  url "https://github.com/cburkhal/sandcastle/archive/refs/tags/v0.4.4.tar.gz"
+  sha256 "a20c66fec2b25cec4b9a12e21bd70549813dd5c172e56179194cc2cefd4f8c3f"
   license "MIT"
   head "https://github.com/cburkhal/sandcastle.git", branch: "main"
 

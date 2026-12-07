@@ -1,6 +1,6 @@
 cask "sandcastle" do
-  version "0.4.2"
-  sha256 "8c267a7b4e474630037307d4597a620d7c84dacfbf441e46c805f0cbca0e91ae"
+  version "0.4.4"
+  sha256 "ae02252bd89fc3d666f6dca0249582569969146ccf74c6d1f6e2bfbe8874d507"
 
   url "https://github.com/cburkhal/sandcastle/releases/download/v#{version}/sandcastle_#{version}_aarch64.dmg"
   name "sandcastle"
